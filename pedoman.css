@@ -328,22 +328,22 @@ blockquote {
   margin-bottom: 12px;
 }
 .petak-icon {
-  width: 56px;
-  height: 56px;
+  width: 72px;
+  height: 72px;
   flex: none;
-  border-radius: 12px;
-  border: 1px solid rgba(74, 53, 28, .1);
-  background-color: #f3ead2;
+  border-radius: 50%;
+  border: 1px solid rgba(74, 53, 28, .12);
+  background-color: #efe5c8;
   background-repeat: no-repeat;
   background-position: center;
-  background-size: 70%;
+  background-size: cover;
 }
-.petak-icon-treasure { background-image: url("images/6_logo_terpisah_png/uang.png"); }
-.petak-icon-battle { background-image: url("images/6_logo_terpisah_png/pedang.png"); }
-.petak-icon-wilayah { background-image: url("images/6_logo_terpisah_png/kastil.png"); }
-.petak-icon-action { background-image: url("images/6_logo_terpisah_png/tanda_seru_putih.png"); }
-.petak-icon-challenge { background-image: url("images/6_logo_terpisah_png/tanda_seru_hitam.png"); }
-.petak-icon-spinner { background-image: url("images/6_logo_terpisah_png/kompas.png"); }
+.petak-icon-treasure { background-image: url("images/Petak_Lingkaran_9_Desain_Terpisah/04_kantong_koin.png"); }
+.petak-icon-battle { background-image: url("images/Petak_Lingkaran_9_Desain_Terpisah/05_pedang.png"); }
+.petak-icon-wilayah { background-image: url("images/Petak_Lingkaran_9_Desain_Terpisah/06_kastil.png"); }
+.petak-icon-action { background-image: url("images/Petak_Lingkaran_9_Desain_Terpisah/09_tanda_seru_kuning.png"); }
+.petak-icon-challenge { background-image: url("images/Petak_Lingkaran_9_Desain_Terpisah/08_tanda_seru_abu.png"); }
+.petak-icon-spinner { background-image: url("images/Petak_Lingkaran_9_Desain_Terpisah/07_spinner.png"); }
 .petak h3 { margin: 0 0 5px; font-size: 1.15rem; line-height: 1.2; }
 .petak .tag {
   display: inline-block;
