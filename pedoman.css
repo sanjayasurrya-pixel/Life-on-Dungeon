@@ -37,6 +37,9 @@
 .bgm-toggle svg { width: 18px; height: 18px; flex: none; }
 
 html { scroll-behavior: smooth; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
 
 body {
   font-family: 'Lora', serif;
@@ -120,8 +123,29 @@ a:focus-visible { outline: 2px solid var(--gold-dark); outline-offset: 2px; }
   .floatnav-fill, .floatnav a { transition: none; }
 }
 
+/* ---------- parallax ---------- */
+.parallax {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.parallax-item {
+  position: absolute;
+  opacity: .11;
+  filter: sepia(.18) saturate(.7);
+  will-change: transform;
+}
+.p-kastil { top: 10%; left: -24px; width: clamp(120px, 16vw, 220px); }
+.p-koin { top: 26%; right: -14px; width: clamp(100px, 13vw, 180px); }
+.p-pedang { top: 60%; left: 3%; width: clamp(90px, 11vw, 160px); }
+.p-spinner { top: 74%; right: 4%; width: clamp(110px, 14vw, 200px); }
+
 /* ---------- masthead ---------- */
 .masthead {
+  position: relative;
+  z-index: 1;
   width: min(760px, 100%);
   text-align: center;
   padding: clamp(40px, 8vw, 72px) 0 30px;
@@ -245,6 +269,8 @@ a:focus-visible { outline: 2px solid var(--gold-dark); outline-offset: 2px; }
 
 /* ---------- daftar isi ---------- */
 .toc {
+  position: relative;
+  z-index: 1;
   width: min(760px, 100%);
   background: var(--card);
   border: 1px solid var(--line);
@@ -267,7 +293,7 @@ a:focus-visible { outline: 2px solid var(--gold-dark); outline-offset: 2px; }
 .toc a:hover, .toc a:focus-visible { color: var(--gold-dark); text-decoration: underline; }
 
 /* ---------- isi buku ---------- */
-.book { width: min(760px, 100%); }
+.book { position: relative; z-index: 1; width: min(760px, 100%); }
 
 .book section {
   padding: 40px 0 46px;
@@ -338,9 +364,9 @@ blockquote {
   background-position: center;
   background-size: cover;
 }
-.petak-icon-treasure { background-image: url("images/Petak_Lingkaran_9_Desain_Terpisah/04_kantong_koin.png"); }
-.petak-icon-battle { background-image: url("images/Petak_Lingkaran_9_Desain_Terpisah/05_pedang.png"); }
-.petak-icon-wilayah { background-image: url("images/Petak_Lingkaran_9_Desain_Terpisah/06_kastil.png"); }
+.petak-icon-treasure { background-image: url("images/Petak_Lingkaran_9_Desain_Terpisah/06_kantong%20koin.png"); }
+.petak-icon-battle { background-image: url("images/Petak_Lingkaran_9_Desain_Terpisah/04_pedang.png"); }
+.petak-icon-wilayah { background-image: url("images/Petak_Lingkaran_9_Desain_Terpisah/05_kastil.png"); }
 .petak-icon-action { background-image: url("images/Petak_Lingkaran_9_Desain_Terpisah/09_tanda_seru_kuning.png"); }
 .petak-icon-challenge { background-image: url("images/Petak_Lingkaran_9_Desain_Terpisah/08_tanda_seru_abu.png"); }
 .petak-icon-spinner { background-image: url("images/Petak_Lingkaran_9_Desain_Terpisah/07_spinner.png"); }
@@ -368,6 +394,21 @@ blockquote {
 .petak-card { --accent: #2e6b64; --accent-soft: rgba(46, 107, 100, .1); }
 .petak-dark { --accent: #5c4a34; --accent-soft: rgba(92, 74, 52, .1); }
 .petak-teal { --accent: #246f86; --accent-soft: rgba(36, 111, 134, .1); }
+
+.inline-icon {
+  width: 28px;
+  height: 28px;
+  vertical-align: -6px;
+  margin-right: 8px;
+  border-radius: 50%;
+}
+.heading-icon {
+  width: 38px;
+  height: 38px;
+  vertical-align: -8px;
+  margin-right: 10px;
+  border-radius: 50%;
+}
 
 /* ---------- tabel ---------- */
 table {
@@ -518,6 +559,8 @@ tbody tr:nth-child(even) { background: rgba(217, 169, 74, .07); }
   color: var(--gold-dark);
 }
 .colophon {
+  position: relative;
+  z-index: 1;
   width: min(760px, 100%);
   text-align: center;
   border-top: 3px double var(--gold);
@@ -545,6 +588,8 @@ tbody tr:nth-child(even) { background: rgba(217, 169, 74, .07); }
   .petak { padding: 16px; }
   h2 { margin-bottom: 12px; }
   .book section { padding: 30px 0 36px; }
+  .parallax-item { opacity: .07; }
+  .p-pedang { display: none; }
 }
 
 /* tabel tetap terbaca di layar sempit */
@@ -564,4 +609,5 @@ tbody tr:nth-child(even) { background: rgba(217, 169, 74, .07); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .parallax { display: none; }
 }

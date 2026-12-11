@@ -11,6 +11,13 @@
 </head>
 <body>
 
+<div class="parallax" aria-hidden="true">
+  <img class="parallax-item p-kastil" data-speed="0.07" src="images/Petak_Lingkaran_9_Desain_Terpisah/05_kastil.png" alt="">
+  <img class="parallax-item p-koin" data-speed="0.14" src="images/Petak_Lingkaran_9_Desain_Terpisah/06_kantong%20koin.png" alt="">
+  <img class="parallax-item p-pedang" data-speed="0.1" src="images/Petak_Lingkaran_9_Desain_Terpisah/04_pedang.png" alt="">
+  <img class="parallax-item p-spinner" data-speed="0.12" src="images/Petak_Lingkaran_9_Desain_Terpisah/07_spinner.png" alt="">
+</div>
+
 <nav class="floatnav" aria-label="Navigasi bab">
   <div class="floatnav-fill" id="navFill" aria-hidden="true"></div>
   <div class="floatnav-scroll">
@@ -150,7 +157,7 @@
         <div class="setup-media"><img src="images/kartu action1.webp" alt="Contoh kartu Action" loading="lazy"></div>
         <figcaption>
           <span class="setup-name">Kartu Action</span>
-          <span class="setup-desc">Ambil saat mendarat di petak tanda seru putih.</span>
+          <span class="setup-desc">Ambil saat mendarat di petak tanda seru kuning.</span>
         </figcaption>
       </figure>
 
@@ -160,14 +167,14 @@
         </div>
         <figcaption>
           <span class="setup-name">Kartu Challenge</span>
-          <span class="setup-desc">Ambil saat mendarat di petak tanda seru hitam.</span>
+          <span class="setup-desc">Ambil saat mendarat di petak tanda seru abu.</span>
         </figcaption>
       </figure>
 
       <figure class="setup-item">
         <div class="setup-media"><img src="images/kartu wilayah.webp" alt="Kartu Wilayah" loading="lazy"></div>
         <figcaption>
-          <span class="setup-name">Kartu Wilayah</span>
+          <span class="setup-name"><img class="inline-icon" src="images/Petak_Lingkaran_9_Desain_Terpisah/05_kastil.png" alt="" aria-hidden="true">Kartu Wilayah</span>
           <span class="setup-desc">Menandai kepemilikan rumah, harga, dan nilai sewa.</span>
         </figcaption>
       </figure>
@@ -175,7 +182,7 @@
       <figure class="setup-item">
         <div class="setup-media"><img src="images/kartu_spesial.webp" alt="Kartu Battle dan kartu spesial" loading="lazy"></div>
         <figcaption>
-          <span class="setup-name">Kartu Battle</span>
+          <span class="setup-name"><img class="inline-icon" src="images/Petak_Lingkaran_9_Desain_Terpisah/04_pedang.png" alt="" aria-hidden="true">Kartu Battle</span>
           <span class="setup-desc">Dipakai saat battle: Attack Basic, Attack Expert, Payday, dan Gacha.</span>
         </figcaption>
       </figure>
@@ -189,7 +196,7 @@
       </figure>
 
       <figure class="setup-item">
-        <div class="setup-media"><img src="images/kartu mana depan.webp" alt="Kartu Mana" loading="lazy"></div>
+        <div class="setup-media"><img src="images/kartu mana.png" alt="Kartu Mana" loading="lazy"></div>
         <figcaption>
           <span class="setup-name">Kartu Mana</span>
           <span class="setup-desc">Mana pemain saat menerima serangan atau efek kartu tertentu.</span>
@@ -207,8 +214,12 @@
         <span class="setup-step-desc">Setiap pemain menerima modal awal 100 koin: 50, 20, 10, 10, 5, 2, 2, dan 1.</span>
       </li>
       <li>
-        <span class="setup-step-title">Ambil 4 kartu Battle</span>
+        <span class="setup-step-title"><img class="inline-icon" src="images/Petak_Lingkaran_9_Desain_Terpisah/04_pedang.png" alt="" aria-hidden="true">Ambil 4 kartu Battle</span>
         <span class="setup-step-desc">Setiap pemain menerima 4 kartu Battle untuk digunakan saat bertarung.</span>
+      </li>
+      <li>
+        <span class="setup-step-title">Ambil 1 kartu Mana dan karakter lingkaran</span>
+        <span class="setup-step-desc">Setiap pemain menerima 1 kartu Mana dan 1 karakter lingkaran sebagai penanda.</span>
       </li>
     </ol>
   </section>
@@ -332,7 +343,7 @@
     </ul>
 
     <h3>45 Kartu Tantangan (7 kategori)</h3>
-    <p>Ditarik saat pion mendarat di petak tanda seru hitam.</p>
+    <p>Ditarik saat pion mendarat di petak tanda seru abu.</p>
     <div class="table-wrap"><table>
       <thead>
         <tr><th scope="col">Kategori</th><th scope="col">Jumlah</th><th scope="col">Contoh kartu</th></tr>
@@ -353,7 +364,7 @@
   </section>
 
   <section id="wilayah">
-    <h2>Wilayah &amp; sewa</h2>
+    <h2><img class="heading-icon" src="images/Petak_Lingkaran_9_Desain_Terpisah/05_kastil.png" alt="" aria-hidden="true">Wilayah &amp; sewa</h2>
     <p>Untuk membeli, kamu harus berhenti tepat di petak wilayah yang belum dimiliki, lalu memutar spinner: warna merah memakai harga merah, warna hitam memakai harga hitam. Tidak boleh membeli jika koin tidak cukup.</p>
     <div class="table-wrap"><table>
       <thead>
@@ -394,6 +405,9 @@
   <button type="button" class="bgm-toggle" id="bgmToggle" aria-pressed="true" aria-label="Matikan musik latar">Musik</button>
 
   <script src="bgm.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <script>
   (function () {
     var nav = document.querySelector('.floatnav');
@@ -544,6 +558,55 @@
     });
 
     update();
+
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduceMotion && window.gsap && window.ScrollTrigger) {
+      gsap.registerPlugin(ScrollTrigger);
+      var mm = gsap.matchMedia();
+
+      mm.add('(min-width: 801px)', function () {
+        var lenis = window.Lenis ? new Lenis({ duration: 1.05, smoothWheel: true }) : null;
+        var ticker;
+        if (lenis) {
+          lenis.on('scroll', ScrollTrigger.update);
+          ticker = function (time) { lenis.raf(time * 1000); };
+          gsap.ticker.add(ticker);
+          gsap.ticker.lagSmoothing(0);
+        }
+
+        gsap.utils.toArray('.parallax-item').forEach(function (el) {
+          var speed = parseFloat(el.getAttribute('data-speed')) || 0.1;
+          gsap.to(el, {
+            y: function () { return window.innerHeight * speed * 1.8; },
+            ease: 'none',
+            scrollTrigger: { trigger: document.body, start: 'top top', end: 'bottom bottom', scrub: true }
+          });
+        });
+
+        return function () {
+          if (lenis) {
+            gsap.ticker.remove(ticker);
+            lenis.destroy();
+          }
+        };
+      });
+
+      mm.add('(max-width: 800px)', function () {
+        gsap.set('.parallax-item', { clearProps: 'transform' });
+      });
+
+      gsap.from('.masthead .crown, .masthead h1, .masthead .edition, .factline, .back-link, .search-wrap', {
+        y: 24, opacity: 0, duration: 0.8, ease: 'power2.out', stagger: 0.08, clearProps: 'transform'
+      });
+
+      gsap.utils.toArray('.book > section').forEach(function (section) {
+        var items = section.querySelectorAll('h2, h3, p, .petak, .setup-item, .setup-steps > li, table, blockquote, .contoh');
+        gsap.from(items, {
+          y: 28, opacity: 0, duration: 0.7, ease: 'power2.out', stagger: 0.04, clearProps: 'transform',
+          scrollTrigger: { trigger: section, start: 'top 82%', once: true }
+        });
+      });
+    }
   })();
   </script>
 
